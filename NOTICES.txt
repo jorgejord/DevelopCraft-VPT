@@ -1,0 +1,18 @@
+OpenAI Video PreTraining (VPT) 1x foundation model
+https://github.com/openai/Video-Pre-Training/tree/095519fbd4ee0e9281d19f19601e45629de9ac3f
+The included library is under the MIT license. See app/VPT/LICENSE.
+Local changes defer the MineRL import in actions.py and use torch.cuda.is_available in torch_util.py.
+The repository includes the original 1x model metadata. Setup downloads the unchanged pretrained weights directly from OpenAI.
+The checksums below identify the files used by this project.
+https://openaipublic.blob.core.windows.net/minecraft-rl/models/foundation-model-1x.model
+SHA-256 d3cf019ef5452bd5a6cc0bddcedfdf66b90f682d23db00fcb364389ab1dde294
+https://openaipublic.blob.core.windows.net/minecraft-rl/models/foundation-model-1x.weights
+SHA-256 016a7f435aed16e03d33d9ea086baec68f9d64ce391057304273fde78975d1ee
+
+Bowen Baker, Ilge Akkaya, Peter Zhokhov, Joost Huizinga, Jie Tang, Adrien Ecoffet, Brandon Houghton, Raul Sampedro and Jeff Clune (2022).
+Video PreTraining (VPT): Learning to Act by Watching Unlabeled Online Videos
+https://arxiv.org/abs/2206.11795
+Anssi Kanervisto and other contributors prepared the public reference implementation.
+
+This independent project is not affiliated with Mojang, Microsoft, OpenAI or DevelopCraft. Minecraft and its assets are not distributed. Use your own licensed Minecraft Java installation and follow the server rules.
+The package uses Java 25, Python 3.12, PyTorch, NumPy, OpenCV, attrs and gym3. The installer downloads its Python dependencies from the configured Python package index. Third-party packages retain their own licenses.

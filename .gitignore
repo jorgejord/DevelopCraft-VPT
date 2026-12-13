@@ -1,0 +1,32 @@
+# The game writes personal data, gameplay captures and settings in app.
+# Only publish the files that ship with a fresh installation.
+/app/*
+!/app/VPT/
+!/app/skill/
+!/app/WatchVPT.jar
+!/app/command-seed.json
+!/app/play.py
+!/app/view.py
+!/app/viewer.html
+!/app/vpt.model
+/app/skill/*
+!/app/skill/DiamondMiner.class
+!/app/skill/Resource.class
+/JVM-argument.txt
+/build/
+__pycache__/
+*.py[cod]
+*.weights
+*.download
+*.log
+*.once
+*.flag
+*.properties
+*.jpg
+*.mp4
+*.zip
+.env
+.env.*
+.vscode/
+.idea/
+

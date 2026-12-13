@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.txt text eol=crlf
+*.class binary
+*.jar binary
+*.model binary
+*.weights binary
+

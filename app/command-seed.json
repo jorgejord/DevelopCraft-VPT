@@ -1,0 +1,660 @@
+{
+  "afk": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "ah": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "auction": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "bal": {
+    "ok": 1,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "ok.balance",
+    "sources": [
+      "attempt",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "balance": {
+    "ok": 1,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "ok.balance",
+    "sources": [
+      "attempt",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "baltop": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "cosmetic": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "craft": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "crates": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "daily": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "dailyquest": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu"
+    ],
+    "destinations": []
+  },
+  "delhome": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "discord": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "ec": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "enderchest": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "fishing": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "god": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "guide": {
+    "ok": 1,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "ok.menu",
+    "sources": [
+      "attempt",
+      "menu",
+      "tip",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "heal": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "home": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "hub": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "jobs": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "leaderboard": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "lobby": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "menu": {
+    "ok": 1,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "ok.menu",
+    "sources": [
+      "attempt",
+      "sidebar",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "money": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "order": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "pay": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "ping": {
+    "ok": 1,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "ok.ping",
+    "sources": [
+      "attempt",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "playerwarp": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "tip",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "points": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "ps": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "pssetting": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "pv": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "quests": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "rank": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "reward": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu"
+    ],
+    "destinations": []
+  },
+  "rtp": {
+    "ok": 1,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "ok.teleport",
+    "sources": [
+      "attempt",
+      "guide",
+      "menu",
+      "owner",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "rules": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "incomplete"
+    ],
+    "destinations": []
+  },
+  "sell": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "server": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "sethome": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "setting": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu"
+    ],
+    "destinations": []
+  },
+  "shop": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "skill": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "skills": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "spawn": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "history",
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "team": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "tpa": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "guide",
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "tpaccept": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "trade": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "menu",
+      "tree"
+    ],
+    "destinations": []
+  },
+  "trash": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  },
+  "warp": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "incomplete"
+    ],
+    "destinations": []
+  },
+  "warplist": {
+    "ok": 1,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "ok.warps",
+    "sources": [
+      "attempt",
+      "history",
+      "tree"
+    ],
+    "destinations": [
+      "afk",
+      "crate",
+      "crates",
+      "fish_event",
+      "loykra"
+    ]
+  },
+  "web": {
+    "ok": 0,
+    "bad": 0,
+    "unclear": 0,
+    "last": 0,
+    "outcome": "",
+    "sources": [
+      "tree"
+    ],
+    "destinations": []
+  }
+}
